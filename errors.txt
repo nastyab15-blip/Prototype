@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/mechanics/exchange_level.rpy", line 177: text expects a non-empty block.
+    text "Комиссия: [fee]г":
+                    ^
+
+Ren'Py Version: Ren'Py 8.5.2.26010301
+Fri May  8 15:51:47 2026
